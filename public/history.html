@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculation History</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <h2 class="nav-logo">CalcApp</h2>
+            <ul class="nav-menu">
+                <li><a href="/">Home</a></li>
+                <li><a href="/calculator">Calculator</a></li>
+                <li><a href="/history" class="active">History</a></li>
+                <li><a href="/about">About</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <div class="container">
+        <div class="history-section">
+            <h1>Calculation History</h1>
+            <p class="subtitle">View, edit, and manage your calculation history</p>
+
+            <div class="history-controls">
+                <button class="btn btn-primary" onclick="loadHistory()">Refresh History</button>
+                <button class="btn btn-danger" onclick="clearAllHistory()">Clear All</button>
+            </div>
+
+            <div id="historyList" class="history-list">
+                <!-- History items will be loaded here -->
+            </div>
+        </div>
+    </div>
+
+    <!-- Edit Modal -->
+    <div id="editModal" class="modal">
+        <div class="modal-content">
+            <span class="close" onclick="closeModal()">&times;</span>
+            <h2>Edit Calculation</h2>
+            <form id="editForm" onsubmit="updateCalculation(event)">
+                <input type="hidden" id="editId">
+                <div class="form-group">
+                    <label for="editOperation">Operation:</label>
+                    <input type="text" id="editOperation" required>
+                </div>
+                <div class="form-group">
+                    <label for="editResult">Result:</label>
+                    <input type="number" id="editResult" step="any" required>
+                </div>
+                <div class="modal-buttons">
+                    <button type="submit" class="btn btn-primary">Update</button>
+                    <button type="button" class="btn btn-secondary" onclick="closeModal()">Cancel</button>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <footer class="footer">
+        <p>&copy; 2025 Calculator App. Semester Project - Web Technologies</p>
+    </footer>
+
+    <script src="js/history.js"></script>
+</body>
+</html>

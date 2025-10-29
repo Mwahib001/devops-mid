@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About - Calculator App</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <h2 class="nav-logo">CalcApp</h2>
+            <ul class="nav-menu">
+                <li><a href="/">Home</a></li>
+                <li><a href="/calculator">Calculator</a></li>
+                <li><a href="/history">History</a></li>
+                <li><a href="/about" class="active">About</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <div class="container">
+        <div class="about-section">
+            <h1>About Calculator App</h1>
+            
+            <div class="about-content">
+                <div class="about-card">
+                    <h2>Project Overview</h2>
+                    <p>This is a semester-level project for Web Technologies course. It demonstrates the implementation of a full-stack web application using modern web development practices.</p>
+                </div>
+
+                <div class="about-card">
+                    <h2>Technologies Used</h2>
+                    <ul class="tech-list">
+                        <li><strong>Frontend:</strong> HTML5, CSS3, Vanilla JavaScript</li>
+                        <li><strong>Backend:</strong> Node.js, Express.js</li>
+                        <li><strong>API:</strong> RESTful API with CRUD operations</li>
+                        <li><strong>Data Storage:</strong> In-memory storage (can be extended to database)</li>
+                    </ul>
+                </div>
+
+                <div class="about-card">
+                    <h2>Features</h2>
+                    <ul class="features-list">
+                        <li>✅ Multi-page web application with navigation</li>
+                        <li>✅ Responsive calculator interface</li>
+                        <li>✅ Basic arithmetic operations (+, -, *, /)</li>
+                        <li>✅ Calculation history tracking</li>
+                        <li>✅ Full CRUD operations on backend</li>
+                        <li>✅ RESTful API endpoints</li>
+                        <li>✅ Edit and delete history records</li>
+                        <li>✅ Clean and modern UI design</li>
+                    </ul>
+                </div>
+
+                <div class="about-card">
+                    <h2>API Endpoints</h2>
+                    <div class="api-table">
+                        <div class="api-row">
+                            <span class="method post">POST</span>
+                            <span class="endpoint">/api/calculations</span>
+                            <span class="description">Create new calculation</span>
+                        </div>
+                        <div class="api-row">
+                            <span class="method get">GET</span>
+                            <span class="endpoint">/api/calculations</span>
+                            <span class="description">Get all calculations</span>
+                        </div>
+                        <div class="api-row">
+                            <span class="method get">GET</span>
+                            <span class="endpoint">/api/calculations/:id</span>
+                            <span class="description">Get single calculation</span>
+                        </div>
+                        <div class="api-row">
+                            <span class="method put">PUT</span>
+                            <span class="endpoint">/api/calculations/:id</span>
+                            <span class="description">Update calculation</span>
+                        </div>
+                        <div class="api-row">
+                            <span class="method delete">DELETE</span>
+                            <span class="endpoint">/api/calculations/:id</span>
+                            <span class="description">Delete calculation</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="about-card">
+                    <h2>Project Structure</h2>
+                    <pre class="code-block">
+calculator-project/
+├── server.js              # Express server & API routes
+├── package.json           # Dependencies
+├── public/
+│   ├── index.html        # Home page
+│   ├── calculator.html   # Calculator page
+│   ├── history.html      # History page
+│   ├── about.html        # About page
+│   ├── css/
+│   │   └── styles.css    # Stylesheet
+│   └── js/
+│       ├── calculator.js # Calculator logic
+│       └── history.js    # History management
+└── README.md             # Documentation
+                    </pre>
+                </div>
+
+                <div class="about-card">
+                    <h2>Developer</h2>
+                    <p>This project was created as a semester assignment for Web Technologies course.</p>
+                    <p><strong>Course:</strong> DevOps for Cloud Computing</p>
+                    <p><strong>Year:</strong> 2025</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <footer class="footer">
+        <p>&copy; 2025 Calculator App. Semester Project - Web Technologies</p>
+    </footer>
+</body>
+</html>

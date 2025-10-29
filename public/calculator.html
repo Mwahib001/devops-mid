@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculator</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <h2 class="nav-logo">CalcApp</h2>
+            <ul class="nav-menu">
+                <li><a href="/">Home</a></li>
+                <li><a href="/calculator" class="active">Calculator</a></li>
+                <li><a href="/history">History</a></li>
+                <li><a href="/about">About</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <div class="container">
+        <div class="calculator-section">
+            <h1>Calculator</h1>
+            
+            <div class="calculator">
+                <input type="text" id="display" class="display" readonly value="0">
+                
+                <div class="buttons">
+                    <button class="btn-calc btn-func" onclick="clearDisplay()">C</button>
+                    <button class="btn-calc btn-func" onclick="deleteLast()">DEL</button>
+                    <button class="btn-calc btn-operator" onclick="appendOperator('/')">/</button>
+                    <button class="btn-calc btn-operator" onclick="appendOperator('*')">*</button>
+                    
+                    <button class="btn-calc" onclick="appendNumber('7')">7</button>
+                    <button class="btn-calc" onclick="appendNumber('8')">8</button>
+                    <button class="btn-calc" onclick="appendNumber('9')">9</button>
+                    <button class="btn-calc btn-operator" onclick="appendOperator('-')">-</button>
+                    
+                    <button class="btn-calc" onclick="appendNumber('4')">4</button>
+                    <button class="btn-calc" onclick="appendNumber('5')">5</button>
+                    <button class="btn-calc" onclick="appendNumber('6')">6</button>
+                    <button class="btn-calc btn-operator" onclick="appendOperator('+')">+</button>
+                    
+                    <button class="btn-calc" onclick="appendNumber('1')">1</button>
+                    <button class="btn-calc" onclick="appendNumber('2')">2</button>
+                    <button class="btn-calc" onclick="appendNumber('3')">3</button>
+                    <button class="btn-calc btn-equals" onclick="calculate()" style="grid-row: span 2;">=</button>
+                    
+                    <button class="btn-calc" onclick="appendNumber('0')" style="grid-column: span 2;">0</button>
+                    <button class="btn-calc" onclick="appendNumber('.')">.</button>
+                </div>
+            </div>
+
+            <div class="result-message" id="resultMessage"></div>
+        </div>
+    </div>
+
+    <footer class="footer">
+        <p>&copy; 2025 Calculator App. Semester Project - Web Technologies</p>
+    </footer>
+
+    <script src="js/calculator.js"></script>
+</body>
+</html>
